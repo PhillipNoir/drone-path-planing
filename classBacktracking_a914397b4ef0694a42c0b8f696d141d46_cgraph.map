@@ -1,0 +1,14 @@
+<map id="Backtracking::computeValidRoute" name="Backtracking::computeValidRoute">
+<area shape="rect" id="Node000001" title="Attempts to execute the L&#45;System string, pruning invalid paths. Starts the recursive engine to find t..." alt="" coords="5,47,209,87"/>
+<area shape="rect" id="Node000002" href="$classBacktracking.html#a161bf2d293ee4c52c025490a41506861" title="The core recursive Backtracking (DFS) engine." alt="" coords="257,55,421,80"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="210,65,244,65,244,70,210,70"/>
+<area shape="poly" id="edge2_Node000002_Node000002" title=" " alt="" coords="308,56,302,46,305,36,318,30,339,28,365,32,376,40,372,44,363,36,339,33,320,35,309,40,307,46,313,53"/>
+<area shape="rect" id="Node000003" href="$classTurtle.html#a147c9d3c54ec8694d6ccc129b65b2edc" title="Retrieves the visual path history for rendering." alt="" coords="469,5,584,31"/>
+<area shape="poly" id="edge3_Node000002_Node000003" title=" " alt="" coords="388,52,464,32,465,37,389,57"/>
+<area shape="rect" id="Node000004" href="$classTurtle.html#a742e003835fc1c07a42a339801b94e11" title="Checks if the current state of the turtle violates any rules." alt="" coords="472,55,581,80"/>
+<area shape="poly" id="edge4_Node000002_Node000004" title=" " alt="" coords="422,65,458,65,458,70,422,70"/>
+<area shape="rect" id="Node000005" href="$classTurtle.html#ab096501a4db4f21c544f6d945ac1d463" title="Executes a single instruction and updates the drone&#39;s position/angle." alt="" coords="475,104,578,129"/>
+<area shape="poly" id="edge5_Node000002_Node000005" title=" " alt="" coords="389,77,465,98,464,103,388,83"/>
+<area shape="rect" id="Node000006" href="$classTurtle.html#aec77d2eb7f3eb2532c8ad6aa71ae17ee" title=" " alt="" coords="632,104,753,129"/>
+<area shape="poly" id="edge6_Node000005_Node000006" title=" " alt="" coords="578,114,618,114,618,119,578,119"/>
+</map>

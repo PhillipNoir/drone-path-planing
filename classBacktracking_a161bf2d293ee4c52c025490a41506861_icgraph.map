@@ -1,0 +1,6 @@
+<map id="Backtracking::explore" name="Backtracking::explore">
+<area shape="rect" id="Node000001" title="The core recursive Backtracking (DFS) engine." alt="" coords="257,29,421,55"/>
+<area shape="poly" id="edge2_Node000001_Node000001" title=" " alt="" coords="381,20,370,11,339,8,314,10,301,15,299,20,306,27,302,31,293,21,298,11,313,5,339,3,372,7,384,16"/>
+<area shape="rect" id="Node000002" href="$classBacktracking.html#a914397b4ef0694a42c0b8f696d141d46" title="Attempts to execute the L&#45;System string, pruning invalid paths. Starts the recursive engine to find t..." alt="" coords="5,22,209,62"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="244,45,210,45,210,39,244,39"/>
+</map>

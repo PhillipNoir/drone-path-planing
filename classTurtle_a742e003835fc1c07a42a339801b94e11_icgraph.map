@@ -1,0 +1,8 @@
+<map id="Turtle::isValid" name="Turtle::isValid">
+<area shape="rect" id="Node000001" title="Checks if the current state of the turtle violates any rules." alt="" coords="469,29,579,55"/>
+<area shape="rect" id="Node000002" href="$classBacktracking.html#a161bf2d293ee4c52c025490a41506861" title="The core recursive Backtracking (DFS) engine." alt="" coords="257,29,421,55"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="455,45,422,45,422,39,455,39"/>
+<area shape="poly" id="edge3_Node000002_Node000002" title=" " alt="" coords="372,19,363,11,339,8,320,10,310,15,308,20,313,28,309,31,302,21,306,11,318,5,339,3,365,6,375,15"/>
+<area shape="rect" id="Node000003" href="$classBacktracking.html#a914397b4ef0694a42c0b8f696d141d46" title="Attempts to execute the L&#45;System string, pruning invalid paths. Starts the recursive engine to find t..." alt="" coords="5,22,209,62"/>
+<area shape="poly" id="edge2_Node000002_Node000003" title=" " alt="" coords="244,45,210,45,210,39,244,39"/>
+</map>
